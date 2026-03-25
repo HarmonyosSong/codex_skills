@@ -1,0 +1,4 @@
+interface:
+  display_name: "HarmonyOS Crash Analysis"
+  short_description: "Analyze HarmonyOS crash logs with Context7 and official docs"
+  default_prompt: "Analyze this HarmonyOS crash log, classify the crash type, cite official guidance, and propose likely fixes."

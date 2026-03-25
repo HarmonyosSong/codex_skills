@@ -1,0 +1,4 @@
+interface:
+  display_name: "HarmonyOS Doc Rules"
+  short_description: "Fetch official ArkTS and ArkUI rules"
+  default_prompt: "Use $harmonyos-arkts-doc-rules to look up the official HarmonyOS rule or API guidance for this task."

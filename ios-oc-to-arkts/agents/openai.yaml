@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS OC to ArkTS"
+  short_description: "Convert iOS Objective-C to ArkTS/ArkUI"
+  default_prompt: "Use $ios-oc-to-arkts to port this Objective-C screen to ArkTS/ArkUI."

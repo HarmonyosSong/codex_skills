@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python To LangChain Coach"
+  short_description: "阶段式 Python 学习与 LangChain 阅读训练"
+  default_prompt: "Use $python-langchain-study-coach to generate the next study phase with 教学.md, 练习.md, and 学习进度.md toward reading LangChain."

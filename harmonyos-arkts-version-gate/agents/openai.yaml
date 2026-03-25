@@ -1,0 +1,4 @@
+interface:
+  display_name: "HarmonyOS Version Gate"
+  short_description: "Detect HarmonyOS target API and app model"
+  default_prompt: "Use $harmonyos-arkts-version-gate to confirm the HarmonyOS model and target API before coding."

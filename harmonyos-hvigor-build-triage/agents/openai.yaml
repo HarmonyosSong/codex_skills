@@ -1,0 +1,4 @@
+interface:
+  display_name: "HarmonyOS Build Triage"
+  short_description: "Run hvigor build, collect logs, summarize errors with fixes"
+  default_prompt: "Run hvigor for this HarmonyOS project, summarize build errors, and propose concrete fixes."

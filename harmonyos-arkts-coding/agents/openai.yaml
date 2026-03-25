@@ -1,0 +1,4 @@
+interface:
+  display_name: "HarmonyOS ArkTS Coding"
+  short_description: "Write or edit HarmonyOS ArkTS and ArkUI code"
+  default_prompt: "Use $harmonyos-arkts-coding to implement this HarmonyOS ArkTS task with minimal coding-only guardrails."

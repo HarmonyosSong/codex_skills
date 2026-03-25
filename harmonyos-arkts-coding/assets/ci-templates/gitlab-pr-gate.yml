@@ -1,0 +1,17 @@
+stages:
+  - verify
+
+arkts_skill_pr_gate:
+  stage: verify
+  image: python:3.11
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+  variables:
+    ARKTS_GUARDRAIL_POLICY: "error-only"
+    ARKTS_GUARDRAIL_MAX_FINDINGS: "200"
+  script:
+    - bash ~/.codex/skills/harmonyos-arkts-coding/scripts/ci/arkts_skill_ci_gate.sh "$CI_PROJECT_DIR"
+  artifacts:
+    when: always
+    paths:
+      - .ci-artifacts/arkts-skill/

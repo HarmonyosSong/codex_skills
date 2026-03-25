@@ -1,0 +1,4 @@
+interface:
+  display_name: "HarmonyOS Quality Gate"
+  short_description: "Run ArkTS guardrail and CI validation"
+  default_prompt: "Use $harmonyos-arkts-quality-gate to validate these HarmonyOS ArkTS changes and summarize the findings."

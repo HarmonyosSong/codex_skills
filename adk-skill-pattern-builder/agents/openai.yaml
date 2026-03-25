@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADK Skill Pattern Builder"
+  short_description: "Create skills with 5 ADK design patterns"
+  default_prompt: "Use $adk-skill-pattern-builder to design or refactor this skill using Tool Wrapper, Generator, Reviewer, Inversion, and Pipeline patterns."
